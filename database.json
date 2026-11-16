@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": 1794669145530,
+    "updatedAt": 1794789866163,
     "schemaVersion": 2
   },
   "settings": {
@@ -787,6 +787,18 @@
       "kind": "regular",
       "difficulty": "Medium",
       "at": 1794669145530
+    },
+    "ae60fd74-089b-4286-be1b-218ba4007c0d": {
+      "requestId": "ae60fd74-089b-4286-be1b-218ba4007c0d",
+      "task": "t08",
+      "taskName": "Brush the dog x2",
+      "member": "m3",
+      "memberName": "AW",
+      "week": "w4",
+      "weekStart": "2026-11-09",
+      "kind": "regular",
+      "difficulty": "Medium",
+      "at": 1794789866162
     }
   },
   "preferences": {
@@ -1780,7 +1792,7 @@
           "required": 2,
           "workload": 4,
           "kind": "selected",
-          "completed": 1
+          "completed": 2
         },
         "t10": {
           "task": "t10",
@@ -13842,6 +13854,36 @@
         },
         {
           "path": "/weeks/w4/assignments/t01/completed",
+          "before": 1,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "id": "f744fbaf-c1a7-49dc-805a-f51a7643ae10",
+      "at": 1794789866163,
+      "actor": "m3",
+      "admin": false,
+      "action": "complete chore",
+      "changes": [
+        {
+          "path": "/completions/ae60fd74-089b-4286-be1b-218ba4007c0d",
+          "added": true,
+          "after": {
+            "requestId": "ae60fd74-089b-4286-be1b-218ba4007c0d",
+            "task": "t08",
+            "taskName": "Brush the dog x2",
+            "member": "m3",
+            "memberName": "AW",
+            "week": "w4",
+            "weekStart": "2026-11-09",
+            "kind": "regular",
+            "difficulty": "Medium",
+            "at": 1794789866162
+          }
+        },
+        {
+          "path": "/weeks/w4/assignments/t08/completed",
           "before": 1,
           "after": 2
         }
